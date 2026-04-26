@@ -169,8 +169,17 @@ export default function App() {
               </button>
               <FileUp size={48} className="text-accent mb-4" />
               <h2 className="text-xl font-bold mb-1 text-center break-all">{file.name}</h2>
-              <p className="text-gray-400 mb-8">{(file.size / 1024 / 1024).toFixed(2)} MB</p>
+              <p className="text-gray-400 mb-6">{(file.size / 1024 / 1024).toFixed(2)} MB</p>
               
+              <div className="w-full border border-[#2a2a2a] bg-[#111] px-4 py-3 mb-8 text-left">
+                <p className="text-[#666] text-[11px] tracking-[1.5px] uppercase font-mono mb-1">
+                  ⚠ Slides are image-based. Text will not be editable in PowerPoint.
+                </p>
+                <p className="text-[#444] text-[11px] tracking-[1.5px] uppercase font-mono">
+                  For presentations only — not for editing.
+                </p>
+              </div>
+
               <button 
                 onClick={processPDF}
                 className="brutalist-border px-8 py-4 brutalist-button bg-accent text-black w-full text-xl"
