@@ -71,7 +71,7 @@ export default function App() {
         setProgress(Math.round(((i - 1) / numPages) * 100));
 
         const page = await pdf.getPage(i);
-        const viewport = page.getViewport({ scale: 1.5 });
+        const viewport = page.getViewport({ scale: 1.2 });
         
         const canvas = document.createElement('canvas');
         const context = canvas.getContext('2d');
@@ -85,7 +85,7 @@ export default function App() {
           viewport: viewport
         }).promise;
         
-        const dataUrl = canvas.toDataURL('image/png');
+        const dataUrl = canvas.toDataURL('image/jpeg', 0.75);
         
         const slide = pres.addSlide();
         slide.addImage({ data: dataUrl, x: 0, y: 0, w: '100%', h: '100%' });
