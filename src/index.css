@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-mono;
+  }
+}
+
+/* Brutalist custom utilities */
+@layer utilities {
+  .brutalist-border {
+    @apply border-2 border-white;
+  }
+  .brutalist-button {
+    @apply font-bold uppercase transition-all duration-200;
+  }
+  .brutalist-button:hover {
+    @apply bg-accent text-black border-accent transform -translate-y-1 shadow-[4px_4px_0_0_#FAFF00];
+  }
+}
